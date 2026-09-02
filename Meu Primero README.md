@@ -1,4 +1,4 @@
-### Hello everyone 👋
+### Olá a todos 👋
 
 Estou aprendendo cada vez mais e sempre em busca de mais com muito esforço e perseverança. :smiley:
 
@@ -9,8 +9,8 @@ Em busca da minha primeira oportunidade de emprego.
 Tudo que aprendi foi através do Devclub
 
 
-<img align="left" width="40px" heigt="40px" src="https://play-lh.googleusercontent.com/QHtlrKc1xREDmsaGb900sJwk-ox4HYFutupt_KPZa5PGzxTkPi998lw20F_bXk829M96H2kUWXLai7x0CcPcoMI=w240-h480-rw" alt="Logo-Image">
 
+<a href="https://www.devclub.com.br/"><img align="left" width="50px" heigt="50px" src="https://play-lh.googleusercontent.com/QHtlrKc1xREDmsaGb900sJwk-ox4HYFutupt_KPZa5PGzxTkPi998lw20F_bXk829M96H2kUWXLai7x0CcPcoMI=w240-h480-rw">
 <br>
 <br>
 <br>
